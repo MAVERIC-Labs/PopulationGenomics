@@ -1,0 +1,5 @@
+Author: Ann Gregory
+
+Description: Takes the input from detectsynandnonsyn.pl and runs MK tests and determines if the gene is neutral, under positive selection or purifying selection.
+
+Last Revision: Apr 2014

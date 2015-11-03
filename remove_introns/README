@@ -1,0 +1,5 @@
+Author: Ann Gregory
+
+Description: Using a list of identified pairs of genes with potential introns, this script removes and concatenates the two gene ends into the singe gene.
+
+Last Revision: Apr 2014
